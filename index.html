@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ใบงาน JavaScript เบื้องต้น</title>
+</head>
+<body>
+<script>
+  const placeName = "วัดหนองแวง";   
+  let ticketPrice = 50;             
+  let visitors = 10;              
+
+  document.write("<h2>ยินดีต้อนรับสู่ " + placeName + "</h2>");
+  document.write("สถานที่ท่องเที่ยว: " + placeName + "<br>");
+  document.write("ราคาบัตรเข้าชม: " + ticketPrice + " บาท<br>");
+  document.write("จำนวนผู้เข้าชม: " + visitors + " คน<br>");
+
+  console.log("สถานที่:", placeName);
+  console.log("ราคาบัตร:", ticketPrice);
+  console.log("จำนวนผู้เข้าชม:", visitors);
+
+  let totalPrice = ticketPrice * visitors;   
+  let remainder = visitors % 3;              
+  let fullGroups = Math.floor(visitors / 3);
+
+  document.write("<hr>");
+  document.write("ราคารวมทั้งหมด: " + totalPrice + " บาท<br>");
+  document.write("แบ่งกลุ่มละ 3 คน ได้ " + fullGroups + " กลุ่ม เหลือเศษ " + remainder + " คน<br>");
+
+  console.log("ราคารวม:", totalPrice);
+  console.log("เศษจากการแบ่งกลุ่ม:", remainder);
+
+
+  let age = 16;  
+
+  document.write("<hr>");
+  document.write("อายุนักท่องเที่ยว: " + age + " ปี<br>");
+
+  if (age >= 18) {
+    document.write("สามารถซื้อบัตรราคาผู้ใหญ่ได้<br>");
+  } else {
+    document.write("ได้รับสิทธิ์ส่วนลดราคาเด็ก/นักเรียน<br>");
+  }
+
+  document.write("<hr>");
+  document.write("<b>รายการรอบการเข้าชม</b><br>");
+
+  for (let i = 1; i <= 5; i++) {
+    document.write("รอบการเข้าชมที่ " + i + "<br>");
+  }
+</script>
+</body>
+</html>
